@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Aditya Pratap | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- fontawesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="nav">
+    <div class="nav-left">
+      <!-- stylish logo -->
+      <div class="logo">
+        <span class="logo-left">&lt;</span>
+        <span class="logo-name">Aditya</span>
+        <span class="logo-right">/&gt;</span>
+      </div>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#resume">Resume</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <button id="themeToggle" class="theme-btn" aria-label="Toggle theme">
+        <i id="themeIcon" class="fa-solid fa-moon"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HEADER / HERO -->
+  <header class="hero">
+    <!-- name (typed) -->
+    <h1 id="nameTyped" class="typed-name" data-text="Aditya Pratap"></h1>
+    <!-- role (typed, on next line) -->
+    <h3 id="roleTyped" class="typed-role" data-text="Web Developer • Programmer • Software Developer"></h3>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about" class="card reveal">
+    <h2>About</h2>
+    <p>
+      I am a passionate software & web developer focused on building real-world, user-centric applications.
+      I create responsive and visually appealing interfaces using HTML, CSS, JavaScript and modern frameworks.<br><br>
+      I regularly practice DSA in C++ on HackerRank to strengthen logic and problem solving. I enjoy learning modern tools and building interactive web experiences.
+    </p>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="card reveal">
+    <h2>Skills</h2>
+    <ul class="skills-list">
+      <li class="skill">HTML5</li>
+      <li class="skill">CSS3</li>
+      <li class="skill">JavaScript</li>
+      <li class="skill">React</li>
+      <li class="skill">Node.js</li>
+      <li class="skill">MongoDB</li>
+      <li class="skill">Express.js</li>
+      <li class="skill">Postman</li>
+      <li class="skill">C++</li>
+      <li class="skill">TypeScript</li>
+      <li class="skill">Git & GitHub</li>
+    </ul>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="card reveal">
+    <h2>Projects</h2>
+
+    <div class="projects-grid">
+      <!-- PROJECT 1 -->
+      <article class="project-card">
+        <div class="project-thumb" aria-hidden="true">
+          <!-- Optional: replace with <img src="path" alt=""> -->
+          <div class="thumb-placeholder">Quiz</div>
+        </div>
+        <div class="project-body">
+          <h3>Quiz App</h3>
+          <p>Interactive quiz with scoring and difficulty levels, localStorage scores and clean UI.</p>
+          <div class="project-actions">
+            <!-- Replace hrefs with your actual links or remove buttons if not needed -->
+            <a class="btn small" href="https://adityapratap-12.github.io/Quiz-app/" target="_blank" rel="noopener">Live</a>
+            <a class="btn outline small" href="https://github.com/Adityapratap-12/Quiz-app" target="_blank" rel="noopener">Code</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJECT 2 -->
+      <article class="project-card">
+        <div class="project-thumb"><div class="thumb-placeholder">Snake</div></div>
+        <div class="project-body">
+          <h3>Snake Game</h3>
+          <p>Classic snake game implemented with JavaScript — touch & keyboard support included.</p>
+          <div class="project-actions">
+            <a class="btn small" href="https://adityapratap-12.github.io/Snake-Game/" target="_blank">Live</a>
+            <a class="btn outline small" href="https://github.com/Adityapratap-12/Snake-Game" target="_blank">Code</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJECT 3 -->
+      <article class="project-card">
+        <div class="project-thumb"><div class="thumb-placeholder">StayEZ</div></div>
+        <div class="project-body">
+          <h3>StayEZ</h3>
+          <p>Booking-style layout with responsive grid and semantic markup.</p>
+          <div class="project-actions">
+            <a class="btn small" href="https://adityapratap-12.github.io/StayEZ/" target="_blank">Live</a>
+            <a class="btn outline small" href="https://github.com/Adityapratap-12/StayEZ" target="_blank">Code</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJECT 4 -->
+      <article class="project-card">
+        <div class="project-thumb"><div class="thumb-placeholder">T3</div></div>
+        <div class="project-body">
+          <h3>Tic-Tac-Toe</h3>
+          <p>Game with win/draw detection and two-player mode.</p>
+          <div class="project-actions">
+            <a class="btn small" href="https://adityapratap-12.github.io/Tic-Tac-Toe/" target="_blank">Live</a>
+            <a class="btn outline small" href="https://github.com/Adityapratap-12/Tic-Tac-Toe" target="_blank">Code</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJECT 5 -->
+      <article class="project-card">
+        <div class="project-thumb"><div class="thumb-placeholder">Calc</div></div>
+        <div class="project-body">
+          <h3>Calculator</h3>
+          <p>Responsive calculator app with keyboard-friendly controls.</p>
+          <div class="project-actions">
+            <a class="btn small" href="https://adityapratap-12.github.io/Calculator/" target="_blank">Live</a>
+            <a class="btn outline small" href="https://github.com/Adityapratap-12/Calculator" target="_blank">Code</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- RESUME -->
+  <section id="resume" class="card reveal">
+    <h2>Resume</h2>
+    <div class="center">
+      <a class="btn" href="/Aditya Resume.pdf" download>Download My Resume</a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="card reveal">
+    <h2>Contact</h2>
+    <div class="socials">
+      <a class="icon" href="mailto:adityapratap0054@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+      <a class="icon" href="https://www.linkedin.com/in/aditya-pratap-dev/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      <a class="icon" href="https://github.com/Adityapratap-12" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 Aditya Pratap</p>
+  </footer>
+
+  <!-- SCRIPTS: typing, reveal-on-scroll, theme toggle -->
+  <script>
+    // Typing (name then role)
+    function typeText(elId, text, speed = 60, callback) {
+      const el = document.getElementById(elId);
+      let i = 0;
+      function step() {
+        if (i < text.length) {
+          el.textContent += text.charAt(i);
+          i++;
+          setTimeout(step, speed);
+        } else if (typeof callback === 'function') {
+          callback();
+        }
+      }
+      step();
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      const name = document.getElementById('nameTyped').getAttribute('data-text');
+      const role = document.getElementById('roleTyped').getAttribute('data-text');
+
+      setTimeout(() => {
+        typeText('nameTyped', name, 70, () => {
+          setTimeout(() => typeText('roleTyped', role, 40), 300);
+        });
+      }, 200);
+    });
+
+    // Reveal on scroll
+    const reveals = document.querySelectorAll('.reveal');
+    function revealOnScroll() {
+      const windowH = window.innerHeight;
+      reveals.forEach(r => {
+        const top = r.getBoundingClientRect().top;
+        if (top < windowH - 100) r.classList.add('active');
+      });
+    }
+    window.addEventListener('scroll', revealOnScroll);
+    window.addEventListener('load', revealOnScroll);
+
+    // theme toggle
+    const themeToggle = document.getElementById('themeToggle');
+    const themeIcon = document.getElementById('themeIcon');
+    function setTheme(isLight) {
+      if (isLight) {
+        document.body.classList.add('light-mode');
+        themeIcon.className = 'fa-solid fa-sun';
+      } else {
+        document.body.classList.remove('light-mode');
+        themeIcon.className = 'fa-solid fa-moon';
+      }
+    }
+    themeToggle.addEventListener('click', () => {
+      const isLight = document.body.classList.toggle('light-mode');
+      setTheme(isLight);
+      try { localStorage.setItem('site_theme_light', isLight ? '1' : '0'); } catch(e){}
+    });
+    (function(){ try{ const s=localStorage.getItem('site_theme_light'); if(s==='1') setTheme(true);}catch(e){} })();
+  </script>
+</body>
+</html>
